@@ -1,2 +1,2 @@
-# Wiki Version:V1.0版
+# Wiki Version:Alpha1.0版
 (ReadMe.mdのバージョンと同じものを使用)
